@@ -55,7 +55,7 @@ It needs a C compiler, CMake and SDL3. `build/arcadia --help` lists the options.
 
 F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
 
-It looks in `/emerson-arcadia` first. The last one chosen here is in again the next time, until "Take it out".
+It looks in `/software/emerson-arcadia` first. The last one chosen here is in again the next time, until "Take it out".
 
 ## The emulator's own keys
 
@@ -70,7 +70,7 @@ It looks in `/emerson-arcadia` first. The last one chosen here is in again the n
 
 ## The menu
 
-Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `arcadia.cfg`, which is in `/emerson-arcadia` on the board.
+Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `arcadia.cfg`, which is in `/software/emerson-arcadia` on the board.
 
 - **Console** : which it is. It turns off and on when this changes.
 - **Speed** : of everything. It isn't kept.

@@ -24,7 +24,7 @@ ROMS = ""
 HAS = "try sound network profile regs load"
 REGISTERS = [ "R0","R1","R2","R3","PSU","PSL","PC" ]
 FLAGS = ("PSL","-_HRWVLC")
-START_DIRECTORY = "/emerson-arcadia"
+START_DIRECTORY = "/software/emerson-arcadia"
 LOAD_AT = None
 
 def Cartridge(link):
