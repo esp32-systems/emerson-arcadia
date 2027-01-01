@@ -8,8 +8,8 @@ The Emerson Arcadia 2001, for the Olimex ESP32-P4-PC, Linux and Windows, by `/au
 - [x] The console : memory, ports, the video chip, sound and controllers.
 - [x] Cartridges, the menu, settings and debugger.
 - [x] Its tests, the comparison with MAME, and the documents.
-- [ ] The Windows version, the same pictures in Wine as on Linux.
-- [ ] On the board, at full speed.
+- [x] The Windows version, the same pictures in Wine as on Linux.
+- [x] On the board, at full speed.
 - [ ] Its repository, and version 1.0.
 
 `../todo.md` has what could come after.
