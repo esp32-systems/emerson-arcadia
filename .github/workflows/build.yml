@@ -64,8 +64,10 @@ jobs:
         run: |
           mkdir -p out && cp build/arcadia LICENSE NOTICE documents/*.md out/
           cp -L ~/sdl/lib/libSDL3.so.0 out/
+          cp source/shared/scripts/control.py source/scripts/machine.py out/
           patchelf --set-rpath '$ORIGIN' out/arcadia
           out/arcadia --help
+          python3 -B out/control.py -h >/dev/null
           tar czf arcadia-linux.tar.gz --transform 's,^out,arcadia,' out
       - uses: actions/upload-artifact@v7
         with: { name: arcadia-linux, path: arcadia-linux.tar.gz, if-no-files-found: error }
@@ -82,6 +84,7 @@ jobs:
         run: |
           make -C source/arcadia windows
           cp LICENSE NOTICE documents/*.md build/windows/
+          cp source/shared/scripts/control.py source/scripts/machine.py build/windows/
       - uses: actions/upload-artifact@v7
         with: { name: arcadia-windows, path: build/windows, if-no-files-found: error }
 
@@ -95,7 +98,7 @@ jobs:
       - name: It runs
         shell: bash
         run: |
-          cd arcadia && ./arcadia.exe --help
+          cd arcadia && ./arcadia.exe --help && python -X utf8 -B control.py -h >/dev/null
           mkdir card && ./arcadia.exe -storage card -headless -speed 0 -frames 100 -screenshot 1.ppm
           test "$(wc -c <1.ppm)" -gt 2000000
 

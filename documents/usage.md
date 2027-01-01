@@ -4,7 +4,7 @@ It is an Emerson Arcadia 2001 : a 2650 that does 298,000 cycles a second, a pict
 
 ## Playing
 
-1. Put a cartridge in, with "Cartridge" in the menu (Print Screen). **With none there is only a blank picture.**
+1. Put a cartridge in, with "Cartridge" in the menu (Ctrl-F11). **With none there is only a blank picture.**
 2. Most have a title, and begin when START is pressed, which is **F1**, or the space. OPTION (F2) and DIFFICULTY (F3) choose the kind of game, before that. Some ask for a number on the keypad, and ENTER.
 3. To start again, press the console's RESET button, which is **Delete**.
 
@@ -62,7 +62,7 @@ It looks in `/software/emerson-arcadia` first. The last one chosen here is in ag
 
 | | |
 | --- | --- |
-| Print Screen | The menu |
+| Ctrl-F11 | The menu |
 | F1 or the space, F2, F3 | The console's START, OPTION and DIFFICULTY |
 | Delete | The console's RESET button |
 | Scroll Lock | The debugger |
@@ -95,7 +95,7 @@ It shows the 2650's registers, the addresses that it is to return to, the progra
 
 ## Controlling it from the PC
 
-`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts cartridges, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. In the Windows and Linux downloads it is beside the emulator, as `control.py`, and needs Python 3. It copies files, starts cartridges, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
 
 ```
 control.py shot   save the display, as shot.png

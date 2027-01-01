@@ -11,7 +11,7 @@ Options :
   -dump <f>        save the memory, 32K
   -samples <f>     save the sound : 16 bit samples, two channels, 48000Hz
 
-Print Screen or F10 is the menu, F7 the cartridges, and Scroll Lock the debugger.
+Ctrl-F11 is the menu, and Scroll Lock the debugger.
 F1 is the console's START, F2 OPTION, F3 DIFFICULTY and Delete RESET. Player 1 has the
 arrows, Ctrl, and 0-9, Backspace (CLEAR) and Return (ENTER). Player 2 has the numeric
 keypad's 8 4 6 2 and 0, and QWE ASD ZXC VBN.
