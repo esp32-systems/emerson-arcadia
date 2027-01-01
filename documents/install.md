@@ -51,8 +51,8 @@ sudo usermod -aG dialout $USER
 There is nothing to install: the emulator runs from its own folder.
 
 1. Unpack the Windows download into a folder, such as `C:\arcadia`. Keep `arcadia.exe` and `SDL3.dll` together.
-2. Double-click `arcadia.exe`. With no cartridge the picture is blank : press F7 and choose one.
+2. Double-click `arcadia.exe`. With no cartridge the picture is blank : press Print Screen, and choose one with "Cartridge".
 
 ### Starting a game
 
-Press F7, and choose a cartridge's file. `usage.md` has the keys.
+Press Print Screen, and choose a cartridge's file with "Cartridge". `usage.md` has the keys.

@@ -4,7 +4,7 @@ It is an Emerson Arcadia 2001 : a 2650 that does 298,000 cycles a second, a pict
 
 ## Playing
 
-1. Put a cartridge in, with F7. **With none there is only a blank picture.**
+1. Put a cartridge in, with "Cartridge" in the menu (Print Screen). **With none there is only a blank picture.**
 2. Most have a title, and begin when START is pressed, which is **F1**, or the space. OPTION (F2) and DIFFICULTY (F3) choose the kind of game, before that. Some ask for a number on the keypad, and ENTER.
 3. To start again, press the console's RESET button, which is **Delete**.
 
@@ -53,7 +53,7 @@ It needs a C compiler, CMake and SDL3. `build/arcadia --help` lists the options.
 
 ## Cartridges
 
-F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
+"Cartridge", in the menu, lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
 
 It looks in `/software/emerson-arcadia` first. The last one chosen here is in again the next time, until "Take it out".
 
@@ -61,11 +61,11 @@ It looks in `/software/emerson-arcadia` first. The last one chosen here is in ag
 
 | | |
 | --- | --- |
-| Print Screen, F10 | The menu |
-| F7 | The cartridges |
+| Print Screen | The menu |
 | F1 or the space, F2, F3 | The console's START, OPTION and DIFFICULTY |
 | Delete | The console's RESET button |
 | Scroll Lock | The debugger |
+| Ctrl-F12 | Turbo : as fast as it will go, and back to normal |
 | Ctrl-Escape | Restart, as if it was turned off and on |
 
 ## The menu
